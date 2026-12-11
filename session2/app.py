@@ -5,8 +5,8 @@ messages = []
 
 @app.route("/")
 def home():
-    return "<h1>Hello </h1>"
-    
+    return "<h1>Hello from Flask! 👋</h1>"
+    return "<h2>welcome"
 
 @app.route("/about")
 def about():
